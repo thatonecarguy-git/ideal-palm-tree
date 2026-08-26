@@ -10,6 +10,6 @@ $logEntry = "IP: $ip | Time: $time | UA: $ua\n";
 file_put_contents($logFile, $logEntry, FILE_APPEND);
 
 
-header("Location: https://www.flickr.com/photos/ronnyackerman667/6065510171");
+header("Location: https://gamejolt.com/games/sfnaf2wonderfulday/263232");
 exit();
 ?>
